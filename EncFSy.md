@@ -1,0 +1,1 @@
+EncFSをDokanyとCryoto++を使ってWindows向けに実装したものです。
